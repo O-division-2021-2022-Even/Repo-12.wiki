@@ -1,3 +1,3 @@
 # automatic card dealing machine
 ***
-![](https://www.google.com/imgres?imgurl=https%3A%2F%2Fs1.dmcdn.net%2Fv%2FAfE9q1LgDmFcY36v2%2Fx1080&imgrefurl=https%3A%2F%2Fwww.dailymotion.com%2Fvideo%2Fx2ybjp0&tbnid=b7g3cebjV2roQM&vet=12ahUKEwjq44qTyuX3AhV9gGMGHc2zAl4QMygKegUIARDHAQ..i&docid=SAHekMgITboSIM&w=1440&h=1080&q=automatic%20card%20dealing%20machine&ved=2ahUKEwjq44qTyuX3AhV9gGMGHc2zAl4QMygKegUIARDHAQ)
+![o](https://user-images.githubusercontent.com/105197233/168723106-5f04e63b-eb2f-43a9-ae6e-be8d986b4db2.jpg)
