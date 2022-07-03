@@ -30,8 +30,8 @@ Total torque:
     = torque*FOS=2.4*1.5
                  =3.6kg-cm
 TOTAL TORQUE=3.6kg-cm
-MOTOR SELECTION:
-60 rpm motor should be used.
-ADAPTER :
-12 V low noise DC motor with metal gears-GRADE A
+  MOTOR SELECTION:
+   60 rpm motor should be used.
+  ADAPTER :
+   12 V low noise DC motor with metal gears-GRADE A
  
